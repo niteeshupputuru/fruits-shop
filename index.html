@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fresh Fruits Premium</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f7fff5;color:#333}
+header{background:#2e7d32;color:#fff;padding:18px 40px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
+nav a{color:#fff;text-decoration:none;margin-left:18px;font-weight:bold}
+.hero{height:80vh;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=1600&q=80') center/cover;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff}
+.hero h1{font-size:56px}.hero p{margin:15px 0;font-size:20px}
+.btn{display:inline-block;background:#ff9800;color:#fff;padding:14px 28px;border-radius:30px;text-decoration:none}
+section{padding:60px 8%}
+h2{text-align:center;color:#2e7d32;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 5px 14px rgba(0,0,0,.15)}
+.card img{width:100%;height:220px;object-fit:cover}
+.card h3,.card p{padding:12px}
+footer{background:#1b5e20;color:#fff;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<h2 style="margin:0;color:#fff">🍎 Fresh Fruits</h2>
+<nav>
+<a href="#">Home</a>
+<a href="#products">Products</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero">
+<div>
+<h1>Fresh & Organic Fruits</h1>
+<p>Premium quality fruits delivered to your doorstep.</p>
+<a class="btn" href="#products">Shop Now</a>
+</div>
+</div>
+
+<section id="products">
+<h2>Featured Fruits</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=800&q=80"><h3>Apples</h3><p>Crisp, fresh and healthy.</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?auto=format&fit=crop&w=800&q=80"><h3>Bananas</h3><p>Rich in energy and potassium.</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=800&q=80"><h3>Oranges</h3><p>Juicy Vitamin C goodness.</p></div>
+</div>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<p style="max-width:800px;margin:auto;text-align:center;line-height:1.8">We source fresh fruits directly from trusted farms and deliver them with care. Our mission is to provide healthy, high-quality produce at affordable prices.</p>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p style="text-align:center">📍 Your City, India</p>
+<p style="text-align:center">📞 +91 98765 43210</p>
+<p style="text-align:center">📧 info@freshfruits.com</p>
+</section>
+
+<footer>© 2026 Fresh Fruits. All Rights Reserved.</footer>
+</body>
+</html>
